@@ -1,1 +1,4 @@
 cookie.txt
+session.cookie
+.aoc_tiles/*
+!.aoc_tiles/tiles/
