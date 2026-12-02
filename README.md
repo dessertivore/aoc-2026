@@ -1,0 +1,1 @@
+AOC 2026!!! In Golang!!
